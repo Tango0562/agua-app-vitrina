@@ -20,7 +20,7 @@ En un reparto de agua hay que recordar quién pidió, quién pagó, quién qued�
 
 | Entrega | Fiados | Caja | Historial |
 |---|---|---|---|
-| <img src="capturas/entrega.webp" width="200" alt="Registrar una entrega"> | <img src="capturas/fiados.webp" width="200" alt="Fiados pendientes"> | <img src="capturas/caja.webp" width="200" alt="Caja del día"> | <img src="capturas/historial.webp" width="200" alt="Historial"> |
+| <img src="entrega.webp" width="200" alt="Registrar una entrega"> | <img src="fiados.webp" width="200" alt="Fiados pendientes"> | <img src="caja.webp" width="200" alt="Caja del día"> | <img src="historial.webp" width="200" alt="Historial"> |
 
 ## Qué hace además
 
